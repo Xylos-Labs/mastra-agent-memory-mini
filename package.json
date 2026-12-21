@@ -1,0 +1,53 @@
+{
+  "author": "Umesh Tharuka Malaviarachchi",
+  "description": "Mastra storage and tools for agent-memory-mini: local-first JSONL memory, no server or API key. Created by Umesh Tharuka Malaviarachchi at Xylos Labs.",
+  "devDependencies": {
+    "@mastra/core": "^1.91.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.0.0",
+    "zod": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": {
+      "default": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "homepage": "https://github.com/Xylos-Labs/mastra-agent-memory-mini",
+  "keywords": [
+    "mastra",
+    "agent-memory",
+    "memory",
+    "llm",
+    "typescript",
+    "local-first"
+  ],
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "name": "mastra-agent-memory-mini",
+  "peerDependencies": {
+    "@mastra/core": "^1.0.0",
+    "zod": "^3.25.0 || ^4.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xylos-Labs/mastra-agent-memory-mini.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm test",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "version": "0.1.0"
+}
